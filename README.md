@@ -11,6 +11,6 @@ Our goal was to correctly identify someone as worth testing for diabetes.
 3. Income: Are people with diabetes more likely to be in lower income brackets?
 
 # Instructions to Run our Code yourself
-1. First, please download our DataScienceGroupAssignment.ipynb file
-2. Using Google Colab, please select "Runtime" -> "Restart session and run all" to ensure a reproducible notebook. If this doesn't work for whatever reason, please run each section individually in order.
+1. First, please download our CIS4020_Diabetes_Final.ipynb file
+2. Using Google Colab, please select "Runtime" -> "Restart session and run all" to ensure a reproducible notebook running from top to bottom. If this doesn't work for whatever reason, please run each section individually in order.
 
